@@ -1,0 +1,186 @@
+{
+  "total_cities": 23463,
+  "total_countries": 176,
+  "avg_aqi": 72.0,
+  "max_aqi": 500,
+  "categories": {
+    "Moderate": 9231,
+    "Good": 9936,
+    "Unhealthy for Sensitive Groups": 1591,
+    "Unhealthy": 2227,
+    "Very Unhealthy": 287,
+    "Hazardous": 191
+  },
+  "top15_polluted": [
+    {
+      "country": "Republic of Korea",
+      "aqi": 421.0
+    },
+    {
+      "country": "Bahrain",
+      "aqi": 188.0
+    },
+    {
+      "country": "Mauritania",
+      "aqi": 179.0
+    },
+    {
+      "country": "Pakistan",
+      "aqi": 178.8
+    },
+    {
+      "country": "United Arab Emirates",
+      "aqi": 163.7
+    },
+    {
+      "country": "Aruba",
+      "aqi": 163.0
+    },
+    {
+      "country": "Kuwait",
+      "aqi": 162.0
+    },
+    {
+      "country": "Qatar",
+      "aqi": 157.5
+    },
+    {
+      "country": "India",
+      "aqi": 153.0
+    },
+    {
+      "country": "Senegal",
+      "aqi": 152.4
+    },
+    {
+      "country": "Saudi Arabia",
+      "aqi": 149.3
+    },
+    {
+      "country": "Gambia",
+      "aqi": 147.0
+    },
+    {
+      "country": "Yemen",
+      "aqi": 144.6
+    },
+    {
+      "country": "Guinea-Bissau",
+      "aqi": 138.8
+    },
+    {
+      "country": "Oman",
+      "aqi": 137.5
+    }
+  ],
+  "top10_cleanest": [
+    {
+      "country": "Palau",
+      "aqi": 16.0
+    },
+    {
+      "country": "Solomon Islands",
+      "aqi": 18.0
+    },
+    {
+      "country": "Maldives",
+      "aqi": 19.0
+    },
+    {
+      "country": "Iceland",
+      "aqi": 23.0
+    },
+    {
+      "country": "Bolivia (Plurinational State of)",
+      "aqi": 23.8
+    },
+    {
+      "country": "Papua New Guinea",
+      "aqi": 24.9
+    },
+    {
+      "country": "Bhutan",
+      "aqi": 26.0
+    },
+    {
+      "country": "Seychelles",
+      "aqi": 26.0
+    },
+    {
+      "country": "Uruguay",
+      "aqi": 26.7
+    },
+    {
+      "country": "Argentina",
+      "aqi": 28.2
+    }
+  ],
+  "top_cities": [
+    {
+      "city": "Bahawalnagar, Pakistan",
+      "aqi": 500.0
+    },
+    {
+      "city": "Rania, India",
+      "aqi": 500.0
+    },
+    {
+      "city": "Gohana, India",
+      "aqi": 500.0
+    },
+    {
+      "city": "Gunnaur, India",
+      "aqi": 500.0
+    },
+    {
+      "city": "Harunabad, Pakistan",
+      "aqi": 500.0
+    },
+    {
+      "city": "Khetri, India",
+      "aqi": 500.0
+    },
+    {
+      "city": "Jahangirpur, India",
+      "aqi": 500.0
+    },
+    {
+      "city": "Kakrala, India",
+      "aqi": 500.0
+    },
+    {
+      "city": "Kandhla, India",
+      "aqi": 500.0
+    },
+    {
+      "city": "Mahendragarh, India",
+      "aqi": 500.0
+    },
+    {
+      "city": "Lodhran, Pakistan",
+      "aqi": 500.0
+    },
+    {
+      "city": "Mailsi, Pakistan",
+      "aqi": 500.0
+    },
+    {
+      "city": "Gajraula, India",
+      "aqi": 500.0
+    },
+    {
+      "city": "Nagaur, India",
+      "aqi": 500.0
+    },
+    {
+      "city": "Dataganj, India",
+      "aqi": 500.0
+    }
+  ],
+  "pollutants": {
+    "CO": 1.4,
+    "Ozone": 35.2,
+    "NO2": 3.1,
+    "PM2.5": 68.5
+  }
+}
